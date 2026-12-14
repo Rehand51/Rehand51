@@ -49,4 +49,3 @@ Muhammad Raihan · Rehand51
   <a href="https://instagram.com/emrehand_">Instagram</a> ·
   <a href="https://youtube.com/@rehand51">YouTube</a> ·
   <a href="mailto:raihanmuaret80@gmail.com">Email</a>
-</p><sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=rehand51">GitSkins</a></sub>
