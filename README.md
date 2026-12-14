@@ -7,13 +7,11 @@ You can also call me KartoffelSalat or ThemBeLex.
 <img src="https://www.gitskins.com/api/section/metro-map?username=rehand51&mode=dark&v=2026-11-11" width="100%" alt="Muhammad Raihan's repositories as a metro map, one line per language" />
 </picture></a>
 
-<sub>Every line is a language I write; every stop is one of my projects.</sub>
+<sub>Just a developer powered by potatoes and questionable decision.</sub>
 
 <div align="center">
   <img height="300" src="https://media.tenor.com/M7aEC35W_ikAAAAM/dexter-morgan-hello-dexter-morgan.gif" alt="Dexter Morgan saying hello" />
-</div><div align="center">🥔 About Me
-
-Just a regular developer with an unreasonable love for potatoes.
+</div><div align="center">
 
 </div><a href="https://github.com/Rehand51/LinuxTnU"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=rehand51&i=0&r=LinuxTnU&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=rehand51&i=0&r=LinuxTnU&mode=dark&v=2026-11-11" width="49%" alt="LinuxTnU: Linux Tools and Utilities, a project to make Linux easier for beginners." /></picture></a> <a href="https://github.com/Rehand51/Kakuru-Reworked"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=rehand51&i=1&r=Kakuru-Reworked&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=rehand51&i=1&r=Kakuru-Reworked&mode=dark&v=2026-11-11" width="49%" alt="Kakuru Reworked: A calculator website with various useful features." /></picture></a>
 
