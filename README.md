@@ -1,107 +1,28 @@
-# Hi 👋, I'm Muhammad Raihan
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=rehand51"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=rehand51&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=rehand51&mode=dark&v=2026-11-11" width="100%" alt="Muhammad Raihan's repositories as a metro map, one line per language" />
+</picture></a>
 
-Also known as KartoffelSalat or ThemBeLex
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-<div align="center">
-  <img src="https://media.tenor.com/M7aEC35W_ikAAAAM/dexter-morgan-hello-dexter-morgan.gif" width="512" alt="Dexter Morgan saying hello" />
-</div>I'm a developer who enjoys exploring different areas of technology, building things, and figuring out how stuff works.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=rehand51&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=rehand51&mode=dark&v=2026-11-11" width="100%" alt="About Muhammad Raihan: Open-source maintainer" />
+</picture>
 
-Currently, I'm focused on software development, Linux, and building my own homelab.
+<a href="https://github.com/Rehand51/LinuxTnU"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=rehand51&i=0&r=LinuxTnU&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=rehand51&i=0&r=LinuxTnU&mode=dark&v=2026-11-11" width="49%" alt="LinuxTnU: LinuxTnU (Linux Tools and Utilities) is a project I'm building to make Linux easier to use, especially for beginners. It aims to bring useful tools into one place, from installing applications like Docker and Tailscale to managing system settings, performing maintenance, and troubleshooting common problems." /></picture></a> <a href="https://github.com/Rehand51/Kakuru-Reworked"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=rehand51&i=1&r=Kakuru-Reworked&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=rehand51&i=1&r=Kakuru-Reworked&mode=dark&v=2026-11-11" width="49%" alt="Kakuru-Reworked: Kakuru adalah website yang memiliki kalkulator dengan beragam fitur-fitur yang dapat digunakan." /></picture></a>
+<a href="https://github.com/Rehand51/Rehand51"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=rehand51&i=2&r=Rehand51&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=rehand51&i=2&r=Rehand51&mode=dark&v=2026-11-11" width="49%" alt="Rehand51: Personal Github Profile Repository" /></picture></a>
 
-## 🚀 What I'm Working On
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=rehand51&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=rehand51&mode=dark&v=2026-11-11" width="100%" alt="Languages: C, Rust, CMake" />
+</picture>
 
-- 🔭 Kakuru — A mathematics application that helps to calculate a series of complex calulation.
-- 🐧 LinuxTnU — An Application that focused on helping users to manage, install apps in Linux.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=rehand51&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=rehand51&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-## 🌱 What I'm Learning
+<a href="https://github.com/rehand51">GitHub</a>
 
-Currently exploring:
-
-- Rust, C, and Python
-- Local AI and machine learning
-- Linux and system administration
-- Networking and infrastructure
-
-I'm always looking for opportunities to learn something new and expand my knowledge.
-
-## 🤝 Open to Collaboration
-
-I'm interested in collaborating on open-source projects related to the technologies I'm currently learning, as well as exploring new areas in the future.
-
-If you have something interesting going on, feel free to reach out!
-
-## 💬 Ask Me About
-
-- My homelab and server projects
-- Linux and self-hosting
-- My current development projects
-- Anything I'm currently learning
-
-## 📫 Connect With Me
-
-- 📧 Email: "raihanmuaret80@gmail.com" (mailto:raihanmuaret80@gmail.com)
-- 🐙 GitHub: "ThemBeLex" (https://github.com/Rehand51)
-- 📸 Instagram: "@emrehand_" (https://instagram.com/emrehand_)
-- ▶️ YouTube: "TheRehandBeLex" (https://youtube.com/@rehand51)
-
-## 🛠️ Languages and Tools
-
-Programming Languages
-
-<p align="left">
-  <a href="https://www.rust-lang.org/"><img src="https://skillicons.dev/icons?i=rust" alt="Rust" height="40" /></a>
-  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" alt="Python" height="40" /></a>
-  <a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c" alt="C" height="40" /></a>
-  <a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" alt="C++" height="40" /></a>
-  <a href="https://go.dev/"><img src="https://skillicons.dev/icons?i=go" alt="Go" height="40" /></a>
-  <a href="https://dart.dev/"><img src="https://skillicons.dev/icons?i=dart" alt="Dart" height="40" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" alt="HTML" height="40" /></a>
-</p>Development and Infrastructure
-
-<p align="left">
-  <a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" height="40" /></a>
-  <a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" alt="Linux" height="40" /></a>
-  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" alt="Git" height="40" /></a>
-  <a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" alt="Bash" height="40" /></a>
-  <a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" height="40" /></a>
-  <a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" height="40" /></a>
-  <a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" height="40" /></a>
-  <a href="https://ollama.com/"><img src="https://cdn.simpleicons.org/ollama" alt="Ollama" height="40" /></a>
-  <a href="https://huggingface.co/"><img src="https://cdn.simpleicons.org/huggingface" alt="Hugging Face" height="40" /></a>
-  <a href="https://streamlit.io/"><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="Streamlit" height="40" /></a>
-</p>Other Technologies and Tools
-
-<p align="left">
-  <a href="https://developer.android.com/studio"><img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio" height="40" /></a>
-  <a href="https://www.arduino.cc/"><img src="https://skillicons.dev/icons?i=arduino" alt="Arduino" height="40" /></a>
-  <a href="https://aws.amazon.com/"><img src="https://skillicons.dev/icons?i=aws" alt="AWS" height="40" /></a>
-  <a href="https://azure.microsoft.com/"><img src="https://skillicons.dev/icons?i=azure" alt="Azure" height="40" /></a>
-  <a href="https://www.blender.org/"><img src="https://skillicons.dev/icons?i=blender" alt="Blender" height="40" /></a>
-  <a href="https://dotnet.microsoft.com/"><img src="https://skillicons.dev/icons?i=dotnet" alt=".NET" height="40" /></a>
-  <a href="https://www.figma.com/"><img src="https://skillicons.dev/icons?i=figma" alt="Figma" height="40" /></a>
-  <a href="https://cloud.google.com/"><img src="https://skillicons.dev/icons?i=gcp" alt="Google Cloud" height="40" /></a>
-  <a href="https://www.heroku.com/"><img src="https://skillicons.dev/icons?i=heroku" alt="Heroku" height="40" /></a>
-  <a href="https://www.adobe.com/products/illustrator.html"><img src="https://skillicons.dev/icons?i=illustrator" alt="Illustrator" height="40" /></a>
-  <a href="https://www.oracle.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="Oracle" height="40" /></a>
-  <a href="https://www.adobe.com/products/photoshop.html"><img src="https://skillicons.dev/icons?i=photoshop" alt="Photoshop" height="40" /></a>
-  <a href="https://unity.com/"><img src="https://skillicons.dev/icons?i=unity" alt="Unity" height="40" /></a>
-  <a href="https://www.unrealengine.com/"><img src="https://skillicons.dev/icons?i=unreal" alt="Unreal Engine" height="40" /></a>
-</p>
- 
-### 🎧 Take a look what I just listened
-
-<p align="center">
-  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31uuflqg5vp5t3443ou2zmq3lrmu&theme=dark&count=2" alt="Recently played Spotify tracks" width="400" />
-</p>
-
-### 📊 My Stats On GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rehand51&show_icons=true&locale=en&theme=transparent" alt="GitHub statistics" />
-</p><p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Rehand51&show_icons=true&locale=en&layout=compact&theme=transparent" alt="Most used programming languages" />
-</p><p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rehand51&theme=transparent" alt="GitHub contribution streak" />
-</p>---
-
-### ⚡ Fun fact: I have RAM.
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=rehand51">GitSkins</a></sub>
